@@ -1,3 +1,8 @@
-* Home
-* Getting Started
-* How to Use
+* [Home] ()
+* [Getting Started] ()
+* [How to Use] ()
+** [Setup an Experiment] ()
+** [Experiment Optimizers] ()
+** [Add Variables to Experiment] ()
+** [Request Experiment Evaluation] ()
+** [Additional Experiment Tools] ()
