@@ -8,6 +8,6 @@ Experiment takes four arguments:
 
 The following example creates an experiment with the name **data_proj** using the **random** optimizer.
 
-`my_expmt = Experiment("data_proj", optimizer="random")`
+> `my_expmt = Experiment("data_proj", optimizer="random")`
 
 
