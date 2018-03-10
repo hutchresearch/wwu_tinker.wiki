@@ -1,3 +1,4 @@
+## Initialize Experiment Object
 To setup an experiment, you will need to create an Experiment object.
 
 Experiment takes four arguments:
@@ -10,4 +11,9 @@ The following example creates an experiment with the name **data_proj** using th
 
 > `my_expmt = Experiment("data_proj", optimizer="random")`
 
+## Additional Utilities
+
+save_expt(file_name): Saves this Experiment in JSON format to the specified file.
+load_expt(file_name): Load the JSON in file_name into this Experiment.
+set_optimizer(optimizer): Sets the optimizer for the for the experiment. Verifies that it is a valid optimizer.
 
