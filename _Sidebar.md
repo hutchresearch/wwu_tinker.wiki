@@ -1,4 +1,4 @@
-* [Home]()
+* [Home](https://github.com/hutchresearch/wwu_tinker/wiki)
 * [Getting Started]()
 * [How to Use]()
   * [Setup an Experiment]()
