@@ -1,3 +1,3 @@
 * Home
 * Getting Started
-* How to use
+* How to Use
