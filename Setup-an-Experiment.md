@@ -6,7 +6,7 @@ Experiment takes four arguments:
 * optimizer (str): Name of the optimizer that the user would like to use. This can be set later.
 * expt_id (str) : ID of already initialized experiment
 
-The following example creates an experiment with the name *data_proj* using the *random* optimizer.
+The following example creates an experiment with the name **data_proj** using the **random** optimizer.
 
 `my_expmt = Experiment("data_proj", optimizer="random")`
 
