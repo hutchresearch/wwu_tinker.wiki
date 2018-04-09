@@ -1,6 +1,6 @@
 * [Home](https://github.com/hutchresearch/wwu_tinker/wiki)
 * [Getting Started](https://github.com/hutchresearch/wwu_tinker/wiki/Getting-Started)
-* [How to Use](https://github.com/hutchresearch/wwu_tinker/wiki/How-To-Use)
+* How to Use
   * [Setup an Experiment](https://github.com/hutchresearch/wwu_tinker/wiki/Setup-an-Experiment)
   * [Experiment Optimizers](https://github.com/hutchresearch/wwu_tinker/wiki/Experiment-Optimizers)
   * [Add Variables to Experiment](https://github.com/hutchresearch/wwu_tinker/wiki/Add-Variables-to-Experiment)
