@@ -4,12 +4,9 @@ It requires an integer as an input denoting the number of configurations to be r
 
 This will return a (JSON) Dictionary of hyperparameter values for all variables in the experiment.
 
-Below is a example using a simple cost function that was used to optimize.
+Below is a example using an arbitrary cost function.
 
 ```python
-def cost_function(x,y):
-    return x*x+y*y
-
 for i in range(1, 10):
     config = test_experiment.next_configuration()
     result = cost_function(config['x'],config['y'])
