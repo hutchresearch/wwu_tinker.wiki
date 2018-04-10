@@ -4,7 +4,7 @@ It requires an integer as an input denoting the number of configurations to be r
 
 This will return a (JSON) Dictionary of hyperparameter values for all variables in the experiment.
 
-Below is a example using an arbitrary cost function.
+Below is a example of a evaluation loop using an arbitrary cost function.
 
 ```python
 for i in range(1, 10):
