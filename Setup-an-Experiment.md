@@ -16,7 +16,7 @@ The following example creates an experiment with the name **data_proj** using th
 * random
 * grid-search
 
-### To change an optimizer
+### To set an optimizer
 
 **set_optimizer(optimizer)**: Sets the optimizer for the for the experiment. Verifies that it is a valid optimizer.
 
