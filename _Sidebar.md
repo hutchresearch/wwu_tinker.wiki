@@ -4,5 +4,5 @@
   * [Setup an Experiment](https://github.com/hutchresearch/wwu_tinker/wiki/Setup-an-Experiment)
   * [Add Variables to Experiment](https://github.com/hutchresearch/wwu_tinker/wiki/Add-Variables-to-Experiment)
   * [Submit Experiment](https://github.com/hutchresearch/wwu_tinker/wiki/Submit-Experiment)
-  * [Request Experiment Evaluation](https://github.com/hutchresearch/wwu_tinker/wiki/Request-Experiment-Evaluation)
+  * [Requesting Hyperparameter Configurations and Reporting Loss](https://github.com/hutchresearch/wwu_tinker/wiki/Request-Experiment-Evaluation)
 * [Example: Iris](https://github.com/hutchresearch/wwu_tinker/wiki/Example:-Iris)
